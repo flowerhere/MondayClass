@@ -1,0 +1,92 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: #0f1320;
+  color: #f3f4f7;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+header p,
+small {
+  color: #a4adc2;
+}
+
+.wallet-row,
+.tabs {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  background: #2d66ff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tabs button {
+  background: #1a2035;
+}
+
+.tabs button.active {
+  background: #2d66ff;
+}
+
+.card,
+.banner {
+  background: #141a2a;
+  border: 1px solid #232b43;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+  color: #c8d0e3;
+}
+
+input {
+  border-radius: 8px;
+  border: 1px solid #323b54;
+  background: #0c1222;
+  color: #f3f4f7;
+  padding: 0.55rem 0.75rem;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.history-list li {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.5rem;
+  align-items: center;
+  border: 1px solid #2f3954;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+a {
+  color: #8ab2ff;
+}

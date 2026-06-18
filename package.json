@@ -1,0 +1,27 @@
+{
+  "name": "mondayclass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test -w contracts",
+    "build": "npm run build -w contracts && npm run build -w web",
+    "lint": "npm run lint -w web"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flowerhere/MondayClass.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/flowerhere/MondayClass/issues"
+  },
+  "homepage": "https://github.com/flowerhere/MondayClass#readme",
+  "private": "true",
+  "workspaces": [
+    "contracts",
+    "web"
+  ]
+}

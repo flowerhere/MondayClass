@@ -1,0 +1,25 @@
+{
+  "name": "mondayclass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flowerhere/MondayClass.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/flowerhere/MondayClass/issues"
+  },
+  "homepage": "https://github.com/flowerhere/MondayClass#readme",
+  "private": "true",
+  "workspaces": [
+    "contracts",
+    "web"
+  ]
+}
